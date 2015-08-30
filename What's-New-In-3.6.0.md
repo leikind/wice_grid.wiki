@@ -85,7 +85,7 @@ Default filter types for date and datetime columns are set by `Wice::Defaults:DE
 
 ## Icons
 
-There are no more icons inside of the gem. Instead, [Font Awesome](https://github.com/FortAwesome/font-awesome-sass) is used.
+There are no more icons inside the gem. Instead, [Font Awesome](https://github.com/FortAwesome/font-awesome-sass) is used.
 
 ## CSS
 
