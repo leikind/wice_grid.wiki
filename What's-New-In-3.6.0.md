@@ -56,7 +56,7 @@ to `application.scss`.
 Setting a configuration value in Wice::Defaults::STRING_MATCHING_OPERATORS to CI_LIKE will result in the following SQL generated for string filters:
 
 ```sql
-UPPER(table.field) LIKE  UPPER(?)"
+UPPER(table.field) LIKE UPPER(?)"
 ```
 
 
