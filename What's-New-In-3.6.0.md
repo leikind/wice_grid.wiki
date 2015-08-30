@@ -4,7 +4,7 @@
 
 Before 3.6.0 `:model_class` was used in column definitions for columns from joined tables.
 
-In 3.6.0 the API has changed to use associations. 
+In 3.6.0 the API has changed to use associations.
 If, say, a `Task` `belongs_to` a `Priority`, a column definition should specify this association using `:assoc`:
 
 ```ruby
@@ -13,7 +13,7 @@ g.column name:  'Priority', attribute: 'name',  assoc: :priority do |task|
 end
 ```
 
-If, say, a `Task` `belongs_to` a `Project`, and a `Project` belongs to a `Customer`, 
+If, say, a `Task` `belongs_to` a `Project`, and a `Project` belongs to a `Customer`,
 `assoc:` should be a list of these associations:
 
 ```ruby
@@ -23,10 +23,9 @@ end
 ```
 
 
-
 ## Blockless Columns For Joined Tables
 
-Blockless columns used to only work for the main model. 
+Blockless columns used to only work for the main model.
 Now they can be used for joined tables, too.
 
 Instead of
@@ -60,13 +59,13 @@ you can write
 
 ## New Way To Choose Datepickers
 
-Before 3.6.0 to choose a datepicker type we used `:helper_style` in column definitions and `Wice::Defaults:HELPER_STYLE` in the configuration_file. 
+Before 3.6.0 to choose a datepicker type we used `:helper_style` in column definitions and `Wice::Defaults:HELPER_STYLE` in the configuration_file.
 
 In 3.6.0 `:helper_style` and `Wice::Defaults:HELPER_STYLE` are gone.
 
-Now each datepicker is simply a separate filter type, and to pick a datepicker we can use `:filter_type`, just like other filter types are chosen. 
+Now each datepicker is simply a separate filter type, and to pick a datepicker we can use `:filter_type`, just like other filter types are chosen.
 
-Filter types for dates and datetimes are 
+Filter types for dates and datetimes are
 
 * `:rails_datetime_helper`
 * `:rails_date_helper`
@@ -90,7 +89,7 @@ There are no more icons inside of the gem. Instead, [Font Awesome](https://githu
 
 ## CSS
 
-CSS is no longer copied to the applications asset directory. Instead the user is supposed to add 
+CSS is no longer copied to the applications asset directory. Instead the user is supposed to add
 
 ```sass
 @import "wice_grid";
@@ -99,6 +98,12 @@ CSS is no longer copied to the applications asset directory. Instead the user is
 ```
 
 to `application.scss`.
+
+`font-awesome-sass` is not a dependency of WiceGrid in case you decide to style WiceGrid icons differently,
+so you need to add it explicitly to your Gemfile:
+
+gem 'font-awesome-sass',  '~> 4.3'
+
 
 
 ## CI_LIKE
