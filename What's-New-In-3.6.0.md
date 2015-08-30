@@ -13,7 +13,8 @@ g.column name:  'Priority', attribute: 'name',  assoc: :priority do |task|
 end
 ```
 
-If, say, a `Customer` `belongs_to` a `Project`, and a `Project` belongs to a customer, `assoc:` should be a list of these associations:
+If, say, a `Task` `belongs_to` a `Project`, and a `Project` belongs to a `Customer`, 
+`assoc:` should be a list of these associations:
 
 ```ruby
 g.column name:  'Customer', attribute: 'name', assoc: [:project, :customer]  do |task|
