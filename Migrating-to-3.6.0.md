@@ -2,19 +2,6 @@
 
 ## New API For Joined Tables
 
-## Icons
-
-There are no more icons inside of the gem. Instead, [Font Awesome](https://github.com/FortAwesome/font-awesome-sass) is used.
-
-## CSS
-
-CSS is no longer copied to the applications asset directory. Instead the user is supposed to add 
-
-```sass
-@import "wice_grid"
-```
-
-to `application.scss`.
 
 ## Blockless Columns For Joined Tables
 
@@ -48,6 +35,20 @@ you can write
 ```ruby
   g.column name:  'Customer', attribute: 'name', assoc: [:project, :customer]
 ```
+
+## Icons
+
+There are no more icons inside of the gem. Instead, [Font Awesome](https://github.com/FortAwesome/font-awesome-sass) is used.
+
+## CSS
+
+CSS is no longer copied to the applications asset directory. Instead the user is supposed to add 
+
+```sass
+@import "wice_grid"
+```
+
+to `application.scss`.
 
 
 ## CI_LIKE
