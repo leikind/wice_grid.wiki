@@ -89,7 +89,7 @@ There are no more icons inside the gem. Instead, [Font Awesome](https://github.c
 
 ## CSS
 
-CSS is no longer copied to the applications asset directory. Instead the user is supposed to add
+CSS is no longer copied to the application asset directory. Instead the user is supposed to add
 
 ```sass
 @import "wice_grid";
