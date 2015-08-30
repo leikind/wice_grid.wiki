@@ -1,5 +1,7 @@
 # Old blog posts about WiceGrid
 
+[WiceGrid Version 3.4.0](https://github.com/leikind/wice_grid/wiki/Migrating-to-3.6.0)
+
 ## 2013
 
 * [WiceGrid Version 3.4.0](https://draft.sx/470ae3fab4e7b4d20e42)
