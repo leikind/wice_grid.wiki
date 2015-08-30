@@ -114,4 +114,3 @@ New `USE_DEFAULT_SCOPE` configuration value from @nathanvda.
 By default ActiveRecord calls are always executed inside `Model.unscoped{}`.
 Setting `USE_DEFAULT_SCOPE` to `true` will use the default scope for all queries.
 
-
