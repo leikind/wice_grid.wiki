@@ -93,7 +93,9 @@ There are no more icons inside of the gem. Instead, [Font Awesome](https://githu
 CSS is no longer copied to the applications asset directory. Instead the user is supposed to add 
 
 ```sass
-@import "wice_grid"
+  @import "wice_grid";
+  @import "font-awesome-sprockets";
+  @import "font-awesome";
 ```
 
 to `application.scss`.
