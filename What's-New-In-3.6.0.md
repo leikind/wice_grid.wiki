@@ -1,4 +1,4 @@
-# Migrating to 3.6.0
+# What's New In 3.6.0
 
 ## New API For Joined Tables
 
