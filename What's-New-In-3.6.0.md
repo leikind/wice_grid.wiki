@@ -2,6 +2,22 @@
 
 ## New API For Joined Tables
 
+## New Way To Choose Datepickers
+
+Before 3.6.0 to choose a datepicker type we used `:helper_style` in column definitions and `Wice::Defaults:HELPER_STYLE` in the configuration_file. 
+
+In 3.6.0 `:helper_style` and `Wice::Defaults:HELPER_STYLE` are gone.
+
+Now each datepicker is a separate filter type, and to pick a datepicker we can use `:filter_type`, just like other filter types are chosen. 
+
+Filter types for dates and datetimes are 
+
+* rails_datetime_helper
+* rails_date_helper
+* jquery_datepicker
+* bootstrap_datepicker
+
+Default filter types for date and datetime columns are set by `Wice::Defaults:DEFAULT_FILTER_FOR_DATE` and `Wice::Defaults:DEFAULT_FILTER_FOR_DATETIME`.
 
 ## Blockless Columns For Joined Tables
 
