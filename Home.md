@@ -1,6 +1,6 @@
 # Old blog posts about WiceGrid
 
-* [Migrating to 3.6.0](https://github.com/leikind/wice_grid/wiki/Migrating-to-3.6.0)
+* [What's New In 3.6.0](https://github.com/leikind/wice_grid/wiki/What's-New-In-3.6.0)
 
 ## 2013
 
